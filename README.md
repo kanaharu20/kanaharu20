@@ -1,14 +1,9 @@
 # Haruya Kanamitsu / 金光 悠陽
 
-Student at University of London (BSc Computer Science, Machine Learning and AI) and 42Tokyo. Intern at INDX.
+- BSc Computer Science (Machine Learning and AI), University of London
+- Student at 42Tokyo
+- Intern at INDX
 
-University of London（CS、機械学習・AI 専攻）と 42Tokyo の学生。INDX でインターン中。
+**Stack**: Python · PyTorch · Hugging Face Transformers · C · Linux
 
-## Stack
-
-Python · PyTorch · Hugging Face Transformers　・ C · Linux
-
-## Contact / 連絡先
-
-- Email: haruya.kanamitsu@gmail.com
-- LinkedIn: [linkedin.com/in/kanamitsu-haruya-a94896428](https://www.linkedin.com/in/kanamitsu-haruya-a94896428/)
+**Contact**: [haruya.kanamitsu@gmail.com](mailto:haruya.kanamitsu@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanamitsu-haruya-a94896428/)
